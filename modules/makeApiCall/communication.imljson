@@ -7,6 +7,8 @@
 	"qs": {
 		"{{...}}": "{{toCollection(parameters.qs, 'key', 'value')}}"
 	},
+	"body": "{{if(parameters.method = 'POST', toCollection(parameters.body, 'key', 'value'))}}",
+	"type": "urlencoded",
 	"timeout": 120000,
 	"response": {
 		"output": {

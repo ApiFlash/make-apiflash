@@ -1,7 +1,7 @@
 {
-	"url": "https://api.apiflash.com/v1/urltoimage/cache/3kZ9Xq.jpeg?access_key=abc123",
+	"url": "https://api.apiflash.com/v1/urltoimage/cache/kQ7vX2mZp9LcT4wR8nYb3HsJ6dFg1AeU.jpeg",
 	"data": "IMAGE_BINARY_DATA",
 	"fileName": "screenshot.jpeg",
-	"extractedHtmlUrl": "https://api.apiflash.com/v1/urltoimage/cache/3kZ9Xq.html?access_key=abc123",
-	"extractedTextUrl": "https://api.apiflash.com/v1/urltoimage/cache/3kZ9Xq.txt?access_key=abc123"
+	"extractedHtmlUrl": "https://api.apiflash.com/v1/urltoimage/cache/Zr5tN8bWq2YhK7cM1xVp4LsD9gJf3EoA.html",
+	"extractedTextUrl": "https://api.apiflash.com/v1/urltoimage/cache/Hc3pL9vTn6QwB2zK8mRy5XdF1sGj4UaE.txt"
 }

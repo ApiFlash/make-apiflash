@@ -19,7 +19,27 @@
 			},
 			{
 				"label": "POST",
-				"value": "POST"
+				"value": "POST",
+				"nested": [
+					{
+						"name": "body",
+						"type": "array",
+						"label": "Body",
+						"help": "Request parameters sent as form data, for example `url` and `format` for `/urltoimage`. POST is useful when parameters such as `css` or `js` are too long for a query string.",
+						"spec": [
+							{
+								"name": "key",
+								"type": "text",
+								"label": "Key"
+							},
+							{
+								"name": "value",
+								"type": "text",
+								"label": "Value"
+							}
+						]
+					}
+				]
 			}
 		]
 	},
@@ -27,6 +47,7 @@
 		"name": "headers",
 		"type": "array",
 		"label": "Headers",
+		"help": "You don't have to add authorization headers; we already did that for you.",
 		"spec": [
 			{
 				"name": "key",
